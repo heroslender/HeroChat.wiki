@@ -1,5 +1,3 @@
-# Channel Configuration
-
 Each channel in HeroChat is defined by a configuration file (e.g., `global.json`, `local.json`). This document details all the available options for configuring a channel.
 
 ## Configuration Fields
