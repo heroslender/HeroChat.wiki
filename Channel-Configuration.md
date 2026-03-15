@@ -71,6 +71,7 @@ Each channel in HeroChat is defined by a configuration file (e.g., `global.json`
     "!"
   ],
   "Format": "[G] {luckperms_prefix} {player_username} {luckperms_suffix} &8> {message}",
+  "Permission": "chat.global",
   "CapslockFilter": {
     "Enabled": true,
     "Percentage": 50,
@@ -93,6 +94,8 @@ Each channel in HeroChat is defined by a configuration file (e.g., `global.json`
     "local"
   ],
   "Format": "{chColor}[L] {luckperms_prefix} {player_username} {luckperms_suffix} &8> {chColor}{message}",
+  "Distance": 60,
+  "CrossWorld": false,
   "CapslockFilter": {
     "Enabled": true,
     "Percentage": 50,
