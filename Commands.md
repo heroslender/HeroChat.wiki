@@ -1,5 +1,3 @@
-# Chat Commands
-
 ## 1. Chat Customization & Settings
 
 ### `/chat`
