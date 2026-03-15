@@ -1,5 +1,3 @@
-# Main Configuration (`config.yml`)
-
 This document outlines the main configuration options for the HeroChat plugin, typically found in `config.yml`.
 
 ## Configuration Fields
