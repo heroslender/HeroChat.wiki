@@ -1,4 +1,4 @@
-# HeroChat
+# [HeroChat](./)
 
 * [Chat Commands](Commands)
 * [Permissions](Permissions)
