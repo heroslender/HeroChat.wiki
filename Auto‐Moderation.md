@@ -1,5 +1,3 @@
-# Auto-Moderation
-
 The Auto-Mod feature in HeroChat allows you to automatically filter, replace, or block messages that match certain patterns. This is useful for preventing spam, advertising, and the use of inappropriate language.
 
 ## How it Works
